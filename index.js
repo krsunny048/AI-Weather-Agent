@@ -39,7 +39,7 @@ async function getWeather(location){
 }
 
 async function Chatting(){
-const question = readlineSync.question('May I have your name? ');
+const question = readlineSync.question('Ask me about weather:- ');
 const prompt = `
 You are a weather-routing AI agent.
 
