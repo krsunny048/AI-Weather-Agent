@@ -56,7 +56,10 @@ function App() {
     setLoading(true);
 
     try {
-      const { data } = await axios.post("/api/chat", { message });
+      const { data } = await axios.post(
+  `${import.meta.env.VITE_API_URL}/api/chat`,
+  { message }
+);
       setMessages((current) => [
         ...current,
         {
