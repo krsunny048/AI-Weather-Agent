@@ -1,4 +1,4 @@
-# 🌦️ AI Weather Agent
+# AI Weather Agent
 
 An AI-powered Weather Assistant built using **Node.js**, **Google Gemini API**, and **WeatherAPI**.
 
@@ -11,7 +11,7 @@ The agent understands natural language weather queries, extracts city and date i
 * Today's weather support
 * Future weather forecast support
 * AI-based city and date extraction
-* JSON-based agent workflow
+* JSON-based agent workflows
 * Environment variable support using `.env`
 
 ## 🛠️ Tech Stack
@@ -20,28 +20,42 @@ The agent understands natural language weather queries, extracts city and date i
 * Google Gemini API
 * WeatherAPI
 * dotenv
-* readline-sync
+* Express
+* React
+* Vite
+* Axios
 
 ## ⚙️ Installation
 
-Install dependencies:
+Install backend dependencies:
 
 ```bash
+cd backend
 npm install
 ```
 
-Create a `.env` file:
+Create `backend/.env`:
 
 ```env
 GEMINI_API_KEY=YOUR_GEMINI_API_KEY
 WEATHER_API_KEY=YOUR_WEATHER_API_KEY
 ```
 
-Run the application:
+Start the backend (from the `backend` directory):
 
 ```bash
-node index.js
+npm start
 ```
+
+Install frontend dependencies and start the React app (from another terminal):
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Open the Vite URL shown in the terminal (usually `http://localhost:5173`).
 
 ## 💡 Example Queries
 
